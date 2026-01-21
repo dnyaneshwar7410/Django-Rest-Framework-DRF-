@@ -2,7 +2,6 @@ from  rest_framework import serializers
 from student.models import Student
 from employees.models import Employee
 
-
 class StudentSerializers(serializers.ModelSerializer):
     class Meta:
         model = Student 
